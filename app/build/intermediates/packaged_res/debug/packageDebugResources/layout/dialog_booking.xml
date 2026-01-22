@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- Countdown Timer Bar (Fixed at top) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/yellow"
+        android:padding="12dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⏱️ Workspace reserved for: "
+            android:fontFamily="@font/charlevoix_pro_bold"
+            android:textSize="14sp"
+            android:textColor="@color/dark_text" />
+
+        <TextView
+            android:id="@+id/countdownTimer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="5:00"
+            android:fontFamily="@font/charlevoix_pro_bold"
+            android:textSize="16sp"
+            android:textColor="@color/dark_text" />
+
+    </LinearLayout>
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Header -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Booking Details"
+                android:fontFamily="@font/sweet_and_salty"
+                android:textSize="24sp"
+                android:textColor="@color/dark_text"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Workspace Selected -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Workspace"
+                android:fontFamily="@font/charlevoix_pro_light"
+                android:textSize="14sp"
+                android:textColor="@color/gray_text"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/workspaceName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sunny Corner Desk"
+                android:fontFamily="@font/charlevoix_pro_bold"
+                android:textSize="18sp"
+                android:textColor="@color/dark_text"
+                android:layout_marginBottom="16dp" />
+
+            <!-- What This Workspace Offers -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="What this workspace offers"
+                android:fontFamily="@font/charlevoix_pro_light"
+                android:textSize="14sp"
+                android:textColor="@color/gray_text"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:id="@+id/workspaceFeatures"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="16dp">
+
+                <!-- Features will be added dynamically -->
+
+            </LinearLayout>
+
+            <!-- Date -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Date"
+                android:fontFamily="@font/charlevoix_pro_light"
+                android:textSize="14sp"
+                android:textColor="@color/gray_text"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/bookingDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Monday, January 1, 2026"
+                android:fontFamily="@font/charlevoix_pro_regular"
+                android:textSize="16sp"
+                android:textColor="@color/dark_text"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Time -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Time"
+                android:fontFamily="@font/charlevoix_pro_light"
+                android:textSize="14sp"
+                android:textColor="@color/gray_text"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/bookingTime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="9:00 AM - 5:00 PM"
+                android:fontFamily="@font/charlevoix_pro_regular"
+                android:textSize="16sp"
+                android:textColor="@color/dark_text"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Base Price -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Base Price"
+                android:fontFamily="@font/charlevoix_pro_light"
+                android:textSize="14sp"
+                android:textColor="@color/gray_text"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/basePrice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="25€"
+                android:fontFamily="@font/charlevoix_pro_regular"
+                android:textSize="16sp"
+                android:textColor="@color/dark_text"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/divider"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Extras Section -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Add Extras"
+                android:fontFamily="@font/charlevoix_pro_bold"
+                android:textSize="18sp"
+                android:textColor="@color/dark_text"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Extra: Monitor -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="0dp"
+                app:strokeWidth="1dp"
+                app:strokeColor="@color/divider">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="12dp"
+                    android:gravity="center_vertical">
+
+                    <CheckBox
+                        android:id="@+id/extraMonitor"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="External Monitor"
+                        android:fontFamily="@font/charlevoix_pro_regular"
+                        android:textSize="16sp"
+                        android:textColor="@color/dark_text" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="5€"
+                        android:fontFamily="@font/charlevoix_pro_medium"
+                        android:textSize="16sp"
+                        android:textColor="@color/dark_text" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Extra: Keyboard & Mouse -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="0dp"
+                app:strokeWidth="1dp"
+                app:strokeColor="@color/divider">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="12dp"
+                    android:gravity="center_vertical">
+
+                    <CheckBox
+                        android:id="@+id/extraKeyboard"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Keyboard &amp; Mouse"
+                        android:fontFamily="@font/charlevoix_pro_regular"
+                        android:textSize="16sp"
+                        android:textColor="@color/dark_text" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="3€"
+                        android:fontFamily="@font/charlevoix_pro_medium"
+                        android:textSize="16sp"
+                        android:textColor="@color/dark_text" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Extra: Locker -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="0dp"
+                app:strokeWidth="1dp"
+                app:strokeColor="@color/divider">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="12dp"
+                    android:gravity="center_vertical">
+
+                    <CheckBox
+                        android:id="@+id/extraLocker"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Personal Locker"
+                        android:fontFamily="@font/charlevoix_pro_regular"
+                        android:textSize="16sp"
+                        android:textColor="@color/dark_text" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="2€"
+                        android:fontFamily="@font/charlevoix_pro_medium"
+                        android:textSize="16sp"
+                        android:textColor="@color/dark_text" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Extra: Coffee & Snacks -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="0dp"
+                app:strokeWidth="1dp"
+                app:strokeColor="@color/divider">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="12dp"
+                    android:gravity="center_vertical">
+
+                    <CheckBox
+                        android:id="@+id/extraCoffee"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Coffee &amp; Snacks"
+                        android:fontFamily="@font/charlevoix_pro_regular"
+                        android:textSize="16sp"
+                        android:textColor="@color/dark_text" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="7€"
+                        android:fontFamily="@font/charlevoix_pro_medium"
+                        android:textSize="16sp"
+                        android:textColor="@color/dark_text" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Extra: Childcare -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="0dp"
+                app:strokeWidth="1dp"
+                app:strokeColor="@color/divider">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="12dp"
+                    android:gravity="center_vertical">
+
+                    <CheckBox
+                        android:id="@+id/extraChildcare"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Childcare"
+                        android:fontFamily="@font/charlevoix_pro_regular"
+                        android:textSize="16sp"
+                        android:textColor="@color/dark_text" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="40€"
+                        android:fontFamily="@font/charlevoix_pro_medium"
+                        android:textSize="16sp"
+                        android:textColor="@color/dark_text" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/divider"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Total Cost -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="24dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Total Cost"
+                    android:fontFamily="@font/charlevoix_pro_bold"
+                    android:textSize="20sp"
+                    android:textColor="@color/dark_text" />
+
+                <TextView
+                    android:id="@+id/totalCost"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="25€"
+                    android:fontFamily="@font/charlevoix_pro_bold"
+                    android:textSize="24sp"
+                    android:textColor="@color/green" />
+
+            </LinearLayout>
+
+            <!-- Booking Consent Checkbox -->
+            <CheckBox
+                android:id="@+id/bookingConsentCheckbox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="I agree to the booking terms and cancellation policy"
+                android:fontFamily="@font/charlevoix_pro_regular"
+                android:textSize="14sp"
+                android:textColor="@color/dark_text"
+                android:layout_marginBottom="8dp"
+                android:buttonTint="@color/sage_green" />
+
+            <!-- Error Message for Booking Consent -->
+            <TextView
+                android:id="@+id/bookingConsentError"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Please accept the booking terms to continue"
+                android:fontFamily="@font/charlevoix_pro_medium"
+                android:textSize="12sp"
+                android:textColor="@color/coral"
+                android:visibility="gone"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Confirm Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/confirmBookingButton"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Confirm Booking"
+                android:fontFamily="@font/sweet_and_salty"
+                android:textSize="18sp"
+                android:textColor="@color/white"
+                app:backgroundTint="@color/green"
+                app:cornerRadius="12dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Cancel Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/cancelBookingButton"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Cancel"
+                android:fontFamily="@font/sweet_and_salty"
+                android:textSize="18sp"
+                android:textColor="@color/coral"
+                app:backgroundTint="@android:color/transparent"
+                app:strokeColor="@color/coral"
+                app:strokeWidth="1dp"
+                app:cornerRadius="12dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/cream_background"
+    android:padding="24dp">
+
+    <!-- Spacer to push content down slightly -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.5" />
+
+    <!-- Illustration Image -->
+    <ImageView
+        android:id="@+id/slideImage"
+        android:layout_width="280dp"
+        android:layout_height="280dp"
+        android:scaleType="fitCenter"
+        android:contentDescription="Onboarding illustration" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.3" />
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/slideTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Welcome to NEST Hamburg"
+        android:textSize="28sp"
+        android:textColor="@color/dark_text"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:paddingHorizontal="16dp"
+        android:lineSpacingExtra="4dp" />
+
+    <!-- Description -->
+    <TextView
+        android:id="@+id/slideDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Your flexible childcare community in one place."
+        android:textSize="16sp"
+        android:textColor="@color/gray_text"
+        android:gravity="center"
+        android:paddingHorizontal="32dp"
+        android:lineSpacingExtra="4dp" />
+
+    <!-- Spacer to balance layout -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

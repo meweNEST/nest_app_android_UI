@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors -->
+    <color name="cream_background">#FDF8F3</color>
+    <color name="white">#FFFFFF</color>
+    <color name="dark_text">#2D2D2D</color>
+    <color name="medium_text">#757575</color>
+    <color name="gray_text">#757575</color>
+    <color name="secondary_text">#757575</color>
+    <color name="sage_green">#7CAE7A</color>
+    <color name="mint_green">#B2E5D1</color>
+    <color name="warm_beige">#D4A574</color>
+    <color name="terracotta">#D4A574</color>
+    <color name="divider_color">#E0E0E0</color>
+    
+    <!-- Mood Board Colors -->
+    <color name="yellow">#FFDE59</color>
+    <color name="mustard_yellow">#FFDE59</color>
+    <color name="orange">#FFBD59</color>
+    <color name="coral">#FF5757</color>
+    <color name="pink">#F87CC8</color>
+    <color name="mint">#B2E5D1</color>
+    
+    <!-- Calendar Status Colors -->
+    <color name="day_available">#7CAE7A</color>
+    <color name="day_limited">#FFDE59</color>
+    <color name="day_full">#E57373</color>
+    
+    <!-- REQUIRED: Missing colors that other files reference -->
+    <color name="trans_yellow">#80FFDE59</color>
+    <color name="ic_launcher_background">#FDF8F3</color>
+    
+    <!-- System Colors -->
+    <color name="black">#000000</color>
+    
+    <!-- Material Design Colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    
+    <!-- Alias names for compatibility -->
+    <color name="green">#7CAE7A</color>
+    <color name="green_dark">#6B9C69</color>
+    <color name="background">#FDF8F3</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="primary">#7CAE7A</color>
+    <color name="primary_dark">#6B9C69</color>
+    <color name="accent">#B2E5D1</color>
+    <color name="availability_green">#7CAE7A</color>
+    <color name="availability_yellow">#F5C842</color>
+    <color name="availability_red">#E57373</color>
+    <color name="gray_light">#CCCCCC</color>
+</resources>

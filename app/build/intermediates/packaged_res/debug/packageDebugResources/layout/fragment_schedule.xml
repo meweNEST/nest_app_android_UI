@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream_background">
+
+    <!-- Fixed NEST logo at top -->
+    <ImageView
+        android:id="@+id/topLogo"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/nest_logo"
+        android:contentDescription="@string/app_name" />
+
+    <!-- Scrollable content below logo -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/topLogo"
+        android:layout_marginTop="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Headline - Sweet & Salty -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:text="Find Your Perfect Spot! 📅"
+                android:fontFamily="@font/sweet_and_salty"
+                android:textColor="@color/dark_text"
+                android:textSize="24sp" />
+
+            <!-- Subline - Charlevoix Light -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="8dp"
+                android:text="Book a workspace that fits your needs"
+                android:fontFamily="@font/charlevoix_pro_light"
+                android:textColor="@color/secondary_text"
+                android:textSize="14sp" />
+
+            <!-- Calendar Card -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/calendarContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="@color/white">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <!-- Month/Year Header -->
+                    <TextView
+                        android:id="@+id/scheduleMonthYear"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:text="January 2026"
+                        android:fontFamily="@font/charlevoix_pro_bold"
+                        android:textSize="18sp"
+                        android:textColor="@color/dark_text"
+                        android:layout_marginBottom="16dp" />
+
+                    <!-- Day Labels -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="8dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="M"
+                            android:gravity="center"
+                            android:fontFamily="@font/charlevoix_pro_medium"
+                            android:textSize="12sp"
+                            android:textColor="@color/gray_text" />
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="T"
+                            android:gravity="center"
+                            android:fontFamily="@font/charlevoix_pro_medium"
+                            android:textSize="12sp"
+                            android:textColor="@color/gray_text" />
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="W"
+                            android:gravity="center"
+                            android:fontFamily="@font/charlevoix_pro_medium"
+                            android:textSize="12sp"
+                            android:textColor="@color/gray_text" />
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="T"
+                            android:gravity="center"
+                            android:fontFamily="@font/charlevoix_pro_medium"
+                            android:textSize="12sp"
+                            android:textColor="@color/gray_text" />
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="F"
+                            android:gravity="center"
+                            android:fontFamily="@font/charlevoix_pro_medium"
+                            android:textSize="12sp"
+                            android:textColor="@color/gray_text" />
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="S"
+                            android:gravity="center"
+                            android:fontFamily="@font/charlevoix_pro_medium"
+                            android:textSize="12sp"
+                            android:textColor="@color/gray_text" />
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="S"
+                            android:gravity="center"
+                            android:fontFamily="@font/charlevoix_pro_medium"
+                            android:textSize="12sp"
+                            android:textColor="@color/gray_text" />
+
+                    </LinearLayout>
+
+                    <!-- Calendar Grid -->
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/calendarGrid"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:nestedScrollingEnabled="false" />
+
+                    <!-- Expand/Collapse Arrow -->
+                    <ImageView
+                        android:id="@+id/calendarExpandArrow"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="8dp"
+                        android:src="@drawable/ic_arrow_down"
+                        android:rotation="180"
+                        android:contentDescription="Expand/Collapse Calendar" />
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Available Workspaces Section -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="12dp"
+                android:text="Available Workspaces"
+                android:fontFamily="@font/charlevoix_pro_bold"
+                android:textSize="20sp"
+                android:textColor="@color/dark_text" />
+
+            <!-- Workspace List -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/scheduleUpcomingList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</RelativeLayout>

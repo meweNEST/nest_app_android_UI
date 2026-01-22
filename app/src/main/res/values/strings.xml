@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NEST</string>
+    <string name="slogan">CoWork &amp; Play</string>
+    <string name="tagline">The Village for Modern Families</string>
+    
+    <!-- Bottom Navigation -->
+    <string name="title_home">Home</string>
+    <string name="title_schedule">Schedule</string>
+    <string name="title_cafe">Café</string>
+    <string name="title_profile">Profile</string>
+    <string name="title_about">About</string>
+    
+    <!-- Login Screen -->
+    <string name="login_title">Welcome to NEST</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="forgot_password">Forgot Password?</string>
+    
+    <!-- Home Screen -->
+    <string name="welcome">Welcome back,</string>
+    <string name="announcements">Announcements</string>
+    <string name="todays_highlights">Today\'s Highlights</string>
+    <string name="upcoming_events">Upcoming Events</string>
+    
+    <!-- Schedule Screen -->
+    <string name="schedule_title">Book Your Space</string>
+    <string name="workspace_booking">Workspace Booking</string>
+    <string name="book">Book</string>
+    <string name="available">Available</string>
+    <string name="limited">Limited</string>
+    <string name="full">Full</string>
+    
+    <!-- Café Screen -->
+    <string name="cafe_menu">Café Menu</string>
+    <string name="coffee">Coffee</string>
+    <string name="food">Food</string>
+    <string name="kids">Kids</string>
+    
+    <!-- Profile Screen -->
+    <string name="parent">Parent</string>
+    <string name="child">Child</string>
+    <string name="membership">Membership</string>
+    <string name="settings">Settings</string>
+    
+    <!-- About Screen -->
+    <string name="opening_hours">Opening Hours</string>
+    <string name="contact">Contact</string>
+    <string name="location">Location</string>
+    <string name="our_team">Our Team</string>
+    
+    <!-- Booking -->
+    <string name="booking_confirmation">Booking Confirmation</string>
+    <string name="workspace">Workspace</string>
+    <string name="date">Date</string>
+    <string name="time">Time</string>
+    <string name="price">Price</string>
+    <string name="extras">Extras</string>
+    <string name="total">Total</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="booking_confirmed">Booking Confirmed!</string>
+    <string name="thank_you">Thank you for your booking</string>
+    <string name="back_to_home">Back to Home</string>
+    
+    <!-- House Rules -->
+    <string name="house_rules">House Rules</string>
+    <string name="view_house_rules">View House Rules</string>
+    <string name="house_rules_title">House Rules</string>
+    <string name="house_rules_content">Welcome to NEST! Please respect our community guidelines:\n\n🤫 Keep noise levels considerate\n✨ Clean up after yourself\n💕 Respect other members\n👶 Children must be supervised\n☕ No outside food in café area\n📅 Book workspaces in advance\n\nThank you for being part of our village! 🌈</string>
+    <string name="got_it">Got It</string>
+    <!-- Onboarding Strings -->
+    <string name="onboarding_skip">SKIP</string>
+
+    <!-- Slide 1 -->
+    <string name="onboarding_slide1_title">Welcome, Ella!</string>
+    <string name="onboarding_slide1_description">Your flexible childcare community in one place. Book care, connect with other parents, and manage your schedule—all from your phone.</string>
+
+    <!-- Slide 2 -->
+    <string name="onboarding_slide2_title">Book Care in Seconds</string>
+    <string name="onboarding_slide2_description">See real-time availability and reserve your spot with just a few taps. No phone calls, no waiting—just simple, instant booking.</string>
+
+    <!-- Slide 3 -->
+    <string name="onboarding_slide3_title">Manage Everything in One Place</string>
+    <string name="onboarding_slide3_description">View your bookings, check availability, and plan ahead. Your childcare schedule, simplified.</string>
+
+    <!-- Slide 4 -->
+    <string name="onboarding_slide4_title">Connect &amp; Grow Together</string>
+    <string name="onboarding_slide4_description">Meet other parents, attend events, and build lasting friendships. NEST is more than childcare - it\'s a family.</string>
+
+    <!-- Slide 5 -->
+    <string name="onboarding_slide5_title">Safe, Reliable Care You Can Trust</string>
+    <string name="onboarding_slide5_description">Your child\'s safety is our priority. With experienced staff, transparent communication, and a caring environment, you can have peace of mind every day.</string>
+</resources>
+
+

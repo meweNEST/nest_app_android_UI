@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.nesthamburg.app.ui.home.HomeFragment"
+        android:label="Home" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.nesthamburg.app.ui.profile.ProfileFragment"
+        android:label="Profile" />
+
+    <fragment
+        android:id="@+id/scheduleFragment"
+        android:name="com.nesthamburg.app.ui.schedule.ScheduleFragment"
+        android:label="Schedule" />
+
+    <fragment
+        android:id="@+id/cafeFragment"
+        android:name="com.nesthamburg.app.ui.cafe.CafeFragment"
+        android:label="Café" />
+
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="com.nesthamburg.app.ui.about.AboutFragment"
+        android:label="About" />
+
+</navigation>

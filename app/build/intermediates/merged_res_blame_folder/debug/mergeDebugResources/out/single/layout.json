@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-mergeDebugResources-49:/layout/activity_booking_confirmed.xml",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/activity_booking_confirmed.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-mergeDebugResources-49:/layout/dialog_floor_plan.xml",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/dialog_floor_plan.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-mergeDebugResources-49:/layout/activity_main.xml",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-mergeDebugResources-49:/layout/item_desk.xml",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/item_desk.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-mergeDebugResources-49:/layout/fragment_schedule.xml",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/fragment_schedule.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-mergeDebugResources-49:/layout/activity_login.xml",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/activity_login.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-mergeDebugResources-49:/layout/item_onboarding_slide.xml",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/item_onboarding_slide.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-mergeDebugResources-49:/layout/fragment_home.xml",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-mergeDebugResources-49:/layout/item_calendar_day.xml",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/item_calendar_day.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-mergeDebugResources-49:/layout/item_upcoming_session.xml",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/item_upcoming_session.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-mergeDebugResources-49:/layout/activity_splash.xml",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.nesthamburg.app-mergeDebugResources-49:/layout/dialog_house_rules.xml",
+        "source": "com.nesthamburg.app-main-52:/layout/dialog_house_rules.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-mergeDebugResources-49:/layout/fragment_about.xml",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/fragment_about.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-mergeDebugResources-49:/layout/dialog_booking_confirmation.xml",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/dialog_booking_confirmation.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-mergeDebugResources-49:/layout/activity_onboarding.xml",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/activity_onboarding.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-mergeDebugResources-49:/layout/fragment_profile.xml",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-mergeDebugResources-49:/layout/dialog_booking.xml",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/dialog_booking.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-mergeDebugResources-49:/layout/fragment_cafe.xml",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/fragment_cafe.xml"
+    }
+]

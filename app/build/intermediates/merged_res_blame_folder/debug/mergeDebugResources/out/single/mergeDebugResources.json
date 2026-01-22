@@ -1,0 +1,362 @@
+[
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_circle_sage_green.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/circle_sage_green.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_circle_today_border.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/circle_today_border.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_ic_calendar.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_onboarding_2.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/onboarding_2.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_button_login_green.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/button_login_green.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_ic_nest_logo.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/ic_nest_logo.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_ic_arrow_down.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/ic_arrow_down.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/color_switch_thumb_color.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/color/switch_thumb_color.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_stats_box_background.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/stats_box_background.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/font_charlevoix_pro_light.otf.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/font/charlevoix_pro_light.otf"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_button_green_small.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/button_green_small.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_circle_background.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/circle_background.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_onboarding_5.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/onboarding_5.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/font_charlevoix_pro_black.otf.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/font/charlevoix_pro_black.otf"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/layout_activity_main.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/layout_activity_splash.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_onboarding_1.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/onboarding_1.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_toggle_background.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/toggle_background.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/layout_item_desk.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/item_desk.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_ic_schedule.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/ic_schedule.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_floor_plan_placeholder.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/floor_plan_placeholder.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_day_full.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/day_full.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_button_green.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/button_green.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_toggle_selected.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/toggle_selected.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/font_charlevoix_pro_medium.otf.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/font/charlevoix_pro_medium.otf"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_rounded_card.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/rounded_card.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_ic_cafe.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/ic_cafe.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/layout_activity_booking_confirmed.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/activity_booking_confirmed.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/layout_fragment_schedule.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/fragment_schedule.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/navigation_nav_graph.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/layout_activity_login.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/activity_login.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/font_charlevoix_pro_regular.otf.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/font/charlevoix_pro_regular.otf"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/layout_fragment_profile.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_ic_floor_plan.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/ic_floor_plan.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_ic_info.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/ic_info.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/layout_activity_onboarding.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/activity_onboarding.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_tab_selector.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/tab_selector.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_button_coral_small.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/button_coral_small.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/layout_fragment_about.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/fragment_about.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_bottom_nav_color.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/bottom_nav_color.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_ic_profile_avatar.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/ic_profile_avatar.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/layout_dialog_booking_confirmation.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/dialog_booking_confirmation.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_circle_indicator.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/circle_indicator.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/layout_fragment_home.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/layout_dialog_booking.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/dialog_booking.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_onboarding_4.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/onboarding_4.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_button_outline.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/button_outline.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_ic_about.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/ic_about.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_onboarding_3.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/onboarding_3.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_date_badge.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/date_badge.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_toggle_unselected.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/toggle_unselected.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/font_charlevoix_pro_thin.otf.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/font/charlevoix_pro_thin.otf"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/layout_item_upcoming_session.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/item_upcoming_session.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/color_switch_track_color.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/color/switch_track_color.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/layout_dialog_house_rules.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/dialog_house_rules.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_ic_home.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_nest_logo.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/nest_logo.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/layout_item_onboarding_slide.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/item_onboarding_slide.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/color_bottom_nav_color.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/color/bottom_nav_color.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/menu_bottom_nav_menu.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.nesthamburg.app-debug-50:/drawable_rounded_card_background.xml.flat",
+        "source": "com.nesthamburg.app-main-52:/drawable/rounded_card_background.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_ic_profile.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/ic_profile.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_day_available.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/day_available.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/font_charlevoix_pro_bold.otf.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/font/charlevoix_pro_bold.otf"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_button_coral.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/button_coral.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/font_sweet_and_salty.otf.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/font/sweet_and_salty.otf"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_input_background.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/input_background.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_day_limited.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/day_limited.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/layout_dialog_floor_plan.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/dialog_floor_plan.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/layout_fragment_cafe.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/fragment_cafe.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/font_charlevoix_pro_extrabold.otf.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/font/charlevoix_pro_extrabold.otf"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/layout_item_calendar_day.xml.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/layout/item_calendar_day.xml"
+    },
+    {
+        "merged": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-debug-50:/drawable_sam_manager.png.flat",
+        "source": "/Users/melli/.gradle/daemon/9.0-milestone-1/com.nesthamburg.app-main-52:/drawable/sam_manager.png"
+    }
+]

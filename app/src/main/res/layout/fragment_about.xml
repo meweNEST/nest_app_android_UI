@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream_background">
+
+    <!-- Fixed NEST logo at top -->
+    <ImageView
+        android:id="@+id/topLogo"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/nest_logo"
+        android:contentDescription="@string/app_name" />
+
+    <!-- Scrollable content below logo -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/topLogo"
+        android:layout_marginTop="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Headline - Sweet & Salty -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:text="About NEST! 🪺"
+                android:fontFamily="@font/sweet_and_salty"
+                android:textColor="@color/dark_text"
+                android:textSize="24sp" />
+
+            <!-- Subline - Charlevoix Light -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="8dp"
+                android:text="Your coworking space designed for parents"
+                android:fontFamily="@font/charlevoix_pro_light"
+                android:textColor="@color/secondary_text"
+                android:textSize="14sp" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                app:cardBackgroundColor="@color/warm_beige"
+                app:cardCornerRadius="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <!-- Section title - Charlevoix Bold -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Welcome to NEST Hamburg"
+                        android:fontFamily="@font/charlevoix_pro_bold"
+                        android:textColor="@color/dark_text"
+                        android:textSize="18sp" />
+
+                    <!-- Body text - Charlevoix Regular -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:lineSpacingExtra="4dp"
+                        android:text="NEST is your collaborative workspace in the heart of Hamburg. We provide a creative and productive environment for freelancers, startups, and remote workers."
+                        android:fontFamily="@font/charlevoix_pro_regular"
+                        android:textColor="@color/dark_text"
+                        android:textSize="14sp" />
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Section header - Opening Hours - Charlevoix Bold -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Opening Hours"
+                android:fontFamily="@font/charlevoix_pro_bold"
+                android:textColor="@color/dark_text"
+                android:textSize="18sp" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <!-- Monday - Friday -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Monday - Friday"
+                            android:fontFamily="@font/charlevoix_pro_regular"
+                            android:textColor="@color/dark_text"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="8:00 AM - 8:00 PM"
+                            android:fontFamily="@font/charlevoix_pro_medium"
+                            android:textColor="@color/sage_green"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+                    <!-- Saturday -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Saturday"
+                            android:fontFamily="@font/charlevoix_pro_regular"
+                            android:textColor="@color/dark_text"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="10:00 AM - 6:00 PM"
+                            android:fontFamily="@font/charlevoix_pro_medium"
+                            android:textColor="@color/sage_green"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+                    <!-- Sunday -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Sunday"
+                            android:fontFamily="@font/charlevoix_pro_regular"
+                            android:textColor="@color/dark_text"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Closed"
+                            android:fontFamily="@font/charlevoix_pro_medium"
+                            android:textColor="@color/gray_text"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Section header - Charlevoix Bold -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Our Amenities"
+                android:fontFamily="@font/charlevoix_pro_bold"
+                android:textColor="@color/dark_text"
+                android:textSize="18sp" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <!-- Amenity items - Charlevoix Regular -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="☕ Café with specialty coffee"
+                        android:fontFamily="@font/charlevoix_pro_regular"
+                        android:textColor="@color/dark_text"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="💻 High-speed WiFi"
+                        android:fontFamily="@font/charlevoix_pro_regular"
+                        android:textColor="@color/dark_text"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="🪑 Flexible desk booking"
+                        android:fontFamily="@font/charlevoix_pro_regular"
+                        android:textColor="@color/dark_text"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="🎨 Creative meeting rooms"
+                        android:fontFamily="@font/charlevoix_pro_regular"
+                        android:textColor="@color/dark_text"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="🌿 Green spaces"
+                        android:fontFamily="@font/charlevoix_pro_regular"
+                        android:textColor="@color/dark_text"
+                        android:textSize="14sp" />
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Section header - Charlevoix Bold -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Contact Us"
+                android:fontFamily="@font/charlevoix_pro_bold"
+                android:textColor="@color/dark_text"
+                android:textSize="18sp" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <!-- Label - Charlevoix Light -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="📍 Address"
+                        android:fontFamily="@font/charlevoix_pro_light"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="12sp" />
+
+                    <!-- Value - Charlevoix Regular -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="Neuer Wall 10, 20354 Hamburg"
+                        android:fontFamily="@font/charlevoix_pro_regular"
+                        android:textColor="@color/dark_text"
+                        android:textSize="14sp" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginVertical="12dp"
+                        android:background="@color/divider_color" />
+
+                    <!-- Label - Charlevoix Light -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="📧 Email"
+                        android:fontFamily="@font/charlevoix_pro_light"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="12sp" />
+
+                    <!-- Value - Charlevoix Regular -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="hello@nesthamburg.com"
+                        android:fontFamily="@font/charlevoix_pro_regular"
+                        android:textColor="@color/dark_text"
+                        android:textSize="14sp" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginVertical="12dp"
+                        android:background="@color/divider_color" />
+
+                    <!-- Label - Charlevoix Light -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="📞 Phone"
+                        android:fontFamily="@font/charlevoix_pro_light"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="12sp" />
+
+                    <!-- Value - Charlevoix Regular -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="+49 40 1234 5678"
+                        android:fontFamily="@font/charlevoix_pro_regular"
+                        android:textColor="@color/dark_text"
+                        android:textSize="14sp" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginVertical="12dp"
+                        android:background="@color/divider_color" />
+
+                    <!-- Label - Charlevoix Light -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="💬 WhatsApp"
+                        android:fontFamily="@font/charlevoix_pro_light"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="12sp" />
+
+                    <!-- Value - Charlevoix Regular -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="+49 40 1234 5678"
+                        android:fontFamily="@font/charlevoix_pro_regular"
+                        android:textColor="@color/dark_text"
+                        android:textSize="14sp" />
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</RelativeLayout>

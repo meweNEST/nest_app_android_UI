@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NEST Hamburg</string>
+    <string name="house_rules_title">House Rules</string>
+    <string name="house_rules_content">Welcome to NEST Hamburg!\n\n1. Please be respectful of other members and their children.\n\n2. Clean up after yourself and your little ones.\n\n3. Keep noise levels reasonable in work areas.\n\n4. Childcare hours are 9:00-17:00.\n\n5. Report any issues to staff immediately.\n\nThank you for being part of our community!</string>
+    <string name="got_it">Got it!</string>
+</resources>

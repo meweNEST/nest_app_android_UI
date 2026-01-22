@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Success Icon/Emoji -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎉"
+            android:textSize="64sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Thank You Message - Sweet & Salty -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Thank You for Your Booking!"
+            android:fontFamily="@font/sweet_and_salty"
+            android:textSize="24sp"
+            android:textColor="@color/dark_text"
+            android:gravity="center"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Detailed Welcome Message - Charlevoix Regular -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="We are looking forward to your visit, Ella. An e-mail is on the way to your inbox with all the important information about your upcoming visit at NEST!"
+            android:fontFamily="@font/charlevoix_pro_regular"
+            android:textSize="16sp"
+            android:textColor="@color/gray_text"
+            android:gravity="center"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/divider"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Special Requests Section - Charlevoix Bold -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Any special requests or needs?"
+            android:fontFamily="@font/charlevoix_pro_bold"
+            android:textSize="18sp"
+            android:textColor="@color/dark_text"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Description - Charlevoix Light -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Let us know about allergies, breastfeeding needs, or anything else we should be aware of."
+            android:fontFamily="@font/charlevoix_pro_light"
+            android:textSize="14sp"
+            android:textColor="@color/gray_text"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Manager Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp"
+            android:layout_marginBottom="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:gravity="center_horizontal">
+
+                <!-- Manager Photo (Round) -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    app:cardCornerRadius="50dp"
+                    app:cardElevation="4dp"
+                    android:layout_marginBottom="16dp">
+
+                    <ImageView
+                        android:id="@+id/managerPhoto"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/sam_manager"
+                        android:contentDescription="Manager Sam" />
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Manager Name - Charlevoix Bold -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sam"
+                    android:fontFamily="@font/charlevoix_pro_bold"
+                    android:textSize="20sp"
+                    android:textColor="@color/dark_text"
+                    android:layout_marginBottom="4dp" />
+
+                <!-- Manager Title - Charlevoix Regular -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Your NEST Manager"
+                    android:fontFamily="@font/charlevoix_pro_regular"
+                    android:textSize="14sp"
+                    android:textColor="@color/gray_text"
+                    android:layout_marginBottom="20dp" />
+
+                <!-- Phone Number -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="📞 "
+                        android:textSize="16sp" />
+
+                    <!-- Phone number - Charlevoix Medium -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="+49 40 1234 5678"
+                        android:fontFamily="@font/charlevoix_pro_medium"
+                        android:textSize="16sp"
+                        android:textColor="@color/dark_text" />
+
+                </LinearLayout>
+
+                <!-- Send Email Button - Sweet & Salty -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/sendEmailButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:text="Send E-Mail"
+                    android:fontFamily="@font/sweet_and_salty"
+                    android:textSize="18sp"
+                    android:textColor="@color/white"
+                    app:backgroundTint="@color/green"
+                    app:cornerRadius="12dp" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Close Button - Sweet & Salty -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/closeButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Close"
+            android:fontFamily="@font/sweet_and_salty"
+            android:textSize="18sp"
+            android:textColor="@color/coral"
+            app:backgroundTint="@android:color/transparent"
+            app:strokeColor="@color/coral"
+            app:strokeWidth="1dp"
+            app:cornerRadius="12dp" />
+
+    </LinearLayout>
+
+</ScrollView>

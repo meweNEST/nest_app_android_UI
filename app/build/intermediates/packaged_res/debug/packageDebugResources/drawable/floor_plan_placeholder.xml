@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="400dp"
+    android:viewportWidth="400"
+    android:viewportHeight="400">
+    
+    <!-- Background -->
+    <path
+        android:fillColor="#FDF8F3"
+        android:pathData="M0,0 L400,0 L400,400 L0,400 Z"/>
+    
+    <!-- Main Room Outline -->
+    <path
+        android:strokeColor="#2D2D2D"
+        android:strokeWidth="3"
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,50 L350,50 L350,350 L50,350 Z"/>
+    
+    <!-- Childcare Room (Top Left) -->
+    <path
+        android:strokeColor="#2D2D2D"
+        android:strokeWidth="2"
+        android:fillColor="#E8F5E9"
+        android:pathData="M50,50 L180,50 L180,150 L50,150 Z"/>
+    
+    <!-- Quiet Zone (Top Right) -->
+    <path
+        android:strokeColor="#2D2D2D"
+        android:strokeWidth="2"
+        android:fillColor="#E3F2FD"
+        android:pathData="M220,50 L350,50 L350,150 L220,150 Z"/>
+    
+    <!-- Open Workspace (Middle Left) -->
+    <path
+        android:strokeColor="#2D2D2D"
+        android:strokeWidth="2"
+        android:fillColor="#FFF9E6"
+        android:pathData="M50,180 L180,180 L180,280 L50,280 Z"/>
+    
+    <!-- Phone Booth (Middle Right) -->
+    <path
+        android:strokeColor="#2D2D2D"
+        android:strokeWidth="2"
+        android:fillColor="#F3E5F5"
+        android:pathData="M220,180 L350,180 L350,280 L220,280 Z"/>
+    
+    <!-- Café (Bottom Left) -->
+    <path
+        android:strokeColor="#2D2D2D"
+        android:strokeWidth="2"
+        android:fillColor="#FFF3E0"
+        android:pathData="M50,310 L180,310 L180,350 L50,350 Z"/>
+    
+    <!-- Lounge (Bottom Right) -->
+    <path
+        android:strokeColor="#2D2D2D"
+        android:strokeWidth="2"
+        android:fillColor="#FCE4EC"
+        android:pathData="M220,310 L350,310 L350,350 L220,350 Z"/>
+    
+    <!-- Desk Icons (using rectangles) -->
+    <!-- Desk 1 - Available (Green) -->
+    <path
+        android:fillColor="#7CAE7A"
+        android:pathData="M100,205 L130,205 L130,235 L100,235 Z"/>
+    
+    <!-- Desk 2 - Available (Green) -->
+    <path
+        android:fillColor="#7CAE7A"
+        android:pathData="M270,85 L300,85 L300,115 L270,115 Z"/>
+    
+    <!-- Desk 3 - Limited (Yellow) -->
+    <path
+        android:fillColor="#F5C842"
+        android:pathData="M270,205 L300,205 L300,235 L270,235 Z"/>
+    
+</vector>
